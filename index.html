@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мен сені сүйемін</title>
+<style>
+  /* Cormorant Garamond Italic (SIL Open Font License 1.1), subset to the phrases below */
+  @font-face { font-family: Heart; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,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) format('woff2'); unicode-range: U+20,U+41,U+45,U+49,U+4A,U+4B,U+4D,U+4E,U+53,U+54,U+61,U+62,U+63,U+64,U+65,U+67,U+68,U+69,U+6A,U+6B,U+6C,U+6D,U+6E,U+6F,U+70,U+72,U+73,U+74,U+75,U+76,U+79,U+7A,U+E4,U+EA,U+2019; }
+  @font-face { font-family: Heart; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,d09GMgABAAAAAASYABAAAAAACQwAAAQ+AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbdhwwBmA/U1RBVEAAVBEICoYchH8BNgIkAxgLDgAEIAWEXAcgDAcbSwdRVDA6KT4SY7fRStBEM4VQaYaVK94E8WT3Va+7/yzkE52tiCC6cC8HlAOKiJkhO4X/Excyr7BXwOFYceLJmtoSerBARqOUiLKfKylSQKiqSYmq1rERxJuwy4xaJtyM2KKbqFcCtVQ/5Hj27e0I4A0AKATBhSCAJ9NYglm1ZtMuIjPrK4qIzK3ILiSyKL2qhEgMwAdSUJhdUYI7QEwMSlhwRxGOQOKEVmZ0UX/i0AiKVLV2cc2exBQ0Ntgc65QYW7HNMvJEeeECNVCynK9snIYlEsAM3pPLB6P6h+ST0C4Rylv32rdg1gsvIADSocqBeDSSBkAwiUrOq83NqxIYfq0xSe42+GuDn9qHBALXAOiaNYoa/iGCMSwDvHFHYSRCeEVWgpW34wD0NfuD/WRT7dH/0wibImeL4+AHFiACeDgGZGkLYEhRUCjkduN9uMenxHkq+bgP3LwrOkC+RYZrTp1xda4SCGacZLJgzzQEVgl8g8QruOZAtqONbZXg61Hcwe7uCSx0awXeYHmet2eH7Ml+SlhUNizJkic4JzJ56mPU5w7WeWenJzvh1NE5VSnYeSOkawgcSrW2c86YYBCJQgSfO5gXPVc0mEnSxkVwjs+ts4syzSBFzp76gO4eGMrs6oTcwTlvz0xnmNqUMorCN7++Pk86Nk7mzCOuzkkITHdPD5GTbJ1za2tz/MHN05j+CffBWv8476ZwabtPRzEFyVhpqS87MX9udj4rKEQlz9ITz9PJZx5ThnLDSbPzB2EjsS72fLIvPP/0g3RyOb752Ga65H8xDE0vjqtcJ8H/3N/NQS/Szsj8zyZQWRg/X4nLwHFmCDE5+uw0Qd4KwdY55Zr5XNyOOD+ZMlV+HnENG8hqGu0vLsuj5iRcIXriICRnYKrLFjCKMLbwCVagiXEXEGiWumjhgb7FVLNEtct4BXhrpSl2bRC8i1HNVP329LxnVFb2d71Y5d9s0eR7yp7QE8rwxY7xrghl3zN36dn7Y/2pNk2PkmWXjAvoQAYnnRblCJo5edOZ1zcWHK17vsq/S/5NAAhgWHHJKvmYitb77q71e4BnWRkjAK8O6LM7ffazrjb7UFgoXfW9Q9BLZFADymLgINs8Sy4jkkaQhBC/IhpvfhIimmgEsGjGHQAh3+ZJCxoxHsAoAFxhGqNchTe3uZptPOcalogS10WkJHAsFkgViAZBnaO86HJ5N374yzkrKaWMeirIJ5c8qohnBtOYzmzi2QWjstWyUEExCemU5Mg2KkB2Adlkxi+nmirypvxK4hlHLvlzqJoMppT5pRQzlZWkt9h0Yz4BayhFHlbJVHf9x4cAa0mHzMUI4Szi2ZTG+vVUkU4R+WQyiylMSyq0kC1sJYasZmFeG1WMya0NqDu+de8hO3WVfEd8iO0Ky7+XbC5DO8mmGDKu0EQVfR8anB/g7GcGW+xJcboPmmEA) format('woff2'); unicode-range: U+119,U+11B,U+12B,U+161,U+259; }
+  @font-face { font-family: Heart; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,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) format('woff2'); unicode-range: U+411,U+41C,U+41E,U+42F,U+430,U+431,U+434,U+435,U+438,U+439,U+43A,U+43B,U+43C,U+43D,U+43E,U+440,U+441,U+442,U+445,U+446,U+447,U+44E,U+44F,U+456; }
+  @font-face { font-family: Heart; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,d09GMgABAAAAAAN4ABAAAAAABuwAAAMdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbgQAcMAZgP1NUQVRAADwRCAqCJIITATYCJAMMCwgABCAFhFwHIAwHG8MFKI7RS8+YSVOE07wXpHied+z1viRlHrNEcqiR5RzKClW9U2EHSnw3IKGn8Cfdz3dJEPH7qHpwswkqumG6thOyVqef/7mmXtSidHr7uAZttEyPSMwUmuBs2EJ7ExhP8IgG4DPPbHWTz0qYiDgTccI+j/32kwWDgCgign572KNOuvuGguzNyqIckL1bRGeD7KOkkjyQRcF/RpCHdFEecCOIpugVvYoVKGygi1CBSqRMX0jxUrA76CNx8aBiPa04pedakSiRwEFZNHLmF5/TYJ94MPYCalU4/pL8Fmhs+9RrnWH/BO0ckgMCeU0UAliDlEZ1JhEySDxLzyhBfOCLjRYiIZpRfWSEiAQIigehoKbESTEyyhakOycKR+E/g/nE3xd/ywACRP4zRkAF3ejGFeAVoAGqOj0mRgmPhqH9p6cnufm5qSnUuM3XvQsvO/f3oSNjUuvr03IRYaEzmxbjo+LhjY+PvF0b4mFs/wq9ePPwEBqBBODy4u2jyvLTk287/PhxRbb7SWUe9306/4P70JmHw49LRcpLZoH6/kqOzgWx7Lcx8WMp6QKsop7tXBNS03aPdQxNfeb8lI49BeXepJu6GFo7ZrQNSZ7qZrAEG/rJI1LtoxxLSPEp/wAKBve3ksKSJ9/N/ovHrW87xEaZmlo4WojHHvM5ucVF6x+rmHvtV6IAMSc3WZa5G79rFRFo7wYAQXN86bW1MEHI9hc3Sb4AvqaW9QF+rtpJMOPs53pXs4DQrYDw5rG6hPCYraMXB5QjNd+gbDN/MwoTEKplPSD0Wb/nSGk8wDIOxB4rUAzqQHXeD2gOxxC6zCdP0W1/OpQQCYM6CJ8o314pBKO55CJfgUpFMqXLUAIzZsiIGSxUBhpG40Vy7/EkedMfuGwum4WW0u+kVIkMcLAYpild5q6WSqa/B/PlMuAiSfCk/kzF3OUnB4uRuXWHtRjiHpK8YG5COxXm2+O+lxJJcmRKYUqfYatv2PAXwJ8bmzE/1QC99RLtYkmGo7s78C3MuCmuUgRayKkQtFyZnOXLkYrk/1/wfwb20d4PYVoPqF4A) format('woff2'); unicode-range: U+4AF,U+4E9; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #16030d; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+  #cap { position: fixed; left: 0; right: 0; bottom: max(7vh, env(safe-area-inset-bottom)); text-align: center;
+    color: #fff3ee; pointer-events: none; transition: opacity .35s; text-shadow: 0 0 18px #ff5c86, 0 2px 8px #3a0419; }
+  #cap b { display: block; font: 600 clamp(30px, 5vh, 46px)/1.2 Heart, Georgia, serif; }
+  #cap span { font: 500 13px/1.6 system-ui, sans-serif; opacity: .8; }
+  #snd { position: fixed; top: max(14px, env(safe-area-inset-top)); right: 14px; min-height: 44px; padding: 0 16px; border-radius: 22px;
+    border: 1px solid #ffffff40; background: #3a0419a0; color: #fff3ee; font: 500 14px system-ui, sans-serif; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" role="img" aria-label="Әр тілдегі «Мен сені сүйемін» сөздерінен құралған айналмалы 3D жүрек"></canvas>
+<div id="cap"><b></b><span></span></div>
+<button id="snd" type="button">♪ Музыка қосу</button>
+<script>
+const PHRASES = [
+  ['Мен сені сүйемін', 'Қазақша'], ['Я тебя люблю', 'Русский'], ['I love you', 'English'], ['Je t’aime', 'Français'],
+  ['Te amo', 'Español'], ['Ti amo', 'Italiano'], ['愛してる', '日本語'], ['أحبك', 'العربية'],
+  ['Seni seviyorum', 'Türkçe'], ['Ich liebe dich', 'Deutsch'], ['我爱你', '中文'], ['사랑해', '한국어'],
+  ['Nakupenda', 'Kiswahili'], ['دوستت دارم', 'فارسی'], ['Мен сени сүйөм', 'Кыргызча'], ['Men seni sevaman', 'Oʻzbekcha'],
+  ['Мин сине яратам', 'Татарча'], ['Səni sevirəm', 'Azərbaycanca'], ['Я тебе кохаю', 'Українська'], ['Я цябе кахаю', 'Беларуская'],
+  ['Обичам те', 'Български'], ['Kocham cię', 'Polski'], ['Miluji tě', 'Čeština'], ['Szeretlek', 'Magyar'],
+  ['Te iubesc', 'Română'], ['Aš tave myliu', 'Lietuvių'], ['Es tevi mīlu', 'Latviešu'], ['Ma armastan sind', 'Eesti'],
+  ['Minä rakastan sinua', 'Suomi'], ['Jag älskar dig', 'Svenska'], ['Jeg elsker deg', 'Norsk'], ['Ik hou van jou', 'Nederlands'],
+  ['Eu te amo', 'Português'], ['Σ’ αγαπώ', 'Ελληνικά'], ['მიყვარხარ', 'ქართული'], ['Ես քեզ սիրում եմ', 'Հայերեն'],
+  ['אני אוהב אותך', 'עברית'], ['Anh yêu em', 'Tiếng Việt'], ['Aku cinta kamu', 'Bahasa Indonesia'], ['Би чамд хайртай', 'Монгол']
+];
+const TOUR = [0, 1, 7, 12, 6, 3];          // phrases the camera visits inside the heart
+const COUNT = 2300, FOCAL = 2.2, TAU = Math.PI * 2;
+const ASSEMBLE = 4, SPIN = 10, STOP = 2.7; // seconds
+const TOUR_TIME = TOUR.length * STOP, CYCLE = SPIN + TOUR_TIME + 2;
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ease = t => { t = clamp(t); return t * t * t * (t * (6 * t - 15) + 10); };
+const mix = (a, b, t) => a + (b - a) * t;
+
+const canvas = document.getElementById('c');
+const gl = canvas.getContext('webgl2', { alpha: false, antialias: false });
+const cap = document.getElementById('cap');
+
+// ---- Music: an original slow piano piece, synthesised here. Two heartbeats per bar.
+const BEAT = 1.3, BAR = BEAT * 2, STEP = BAR / 8;
+const CHORDS = [ // bass, then the arpeggio's four notes (MIDI)
+  [45, 57, 60, 64, 71], [41, 57, 60, 65, 67], [48, 55, 60, 64, 67], [43, 55, 59, 62, 69],
+  [45, 57, 60, 64, 71], [41, 57, 60, 64, 65], [38, 57, 60, 62, 65], [40, 56, 59, 62, 64]];
+const MELODY = [ // [step, note] pairs per bar, over sixteen bars
+  [], [], [], [], [0, 76, 3, 74, 4, 72], [0, 72, 6, 74], [0, 76, 4, 79], [0, 74],
+  [0, 76, 3, 77, 4, 76], [0, 72, 4, 69], [0, 74, 3, 76, 4, 77], [0, 76, 4, 71],
+  [0, 81, 4, 79], [0, 76, 3, 74, 4, 72], [0, 74, 4, 69], [0, 71]];
+const hz = m => 440 * 2 ** ((m - 69) / 12);
+
+function makeRoom(ac) { // master bus with a soft generated reverb
+  const bus = ac.createGain(), out = ac.createGain(), wet = ac.createGain(), rev = ac.createConvolver();
+  const ir = ac.createBuffer(2, ac.sampleRate * 3, ac.sampleRate);
+  for (let c = 0; c < 2; c++) {
+    const d = ir.getChannelData(c);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 3;
+  }
+  rev.buffer = ir; wet.gain.value = 0.35;
+  bus.connect(out); bus.connect(rev).connect(wet).connect(out); out.connect(ac.destination);
+  return { bus, out };
+}
+function tone(ac, bus, { f, to = f, at, peak, attack, length, type = 'sine' }) {
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, at);
+  if (to !== f) o.frequency.exponentialRampToValueAtTime(to, at + length * 0.6);
+  g.gain.setValueAtTime(0.0001, at);
+  g.gain.exponentialRampToValueAtTime(peak, at + attack);
+  g.gain.exponentialRampToValueAtTime(0.0001, at + length);
+  o.connect(g).connect(bus); o.start(at); o.stop(at + length + 0.05);
+}
+function piano(ac, bus, note, at, vol) {
+  const f = hz(note);
+  [[1, 1, 2.8], [2, 0.32, 1.7], [3, 0.12, 1], [4, 0.05, 0.6]].forEach(([k, v, length]) =>
+    tone(ac, bus, { f: f * k * (1 + 0.0004 * k * k), at, peak: vol * v, attack: 0.008, length }));
+}
+function playBar(ac, bus, n, at) {
+  const [bass, ...notes] = CHORDS[n % 8];
+  piano(ac, bus, bass, at, 0.16);
+  [0, 1, 2, 3, 2, 1, 2, 3].forEach((k, i) => piano(ac, bus, notes[k], at + i * STEP, i % 4 ? 0.055 : 0.075));
+  const m = MELODY[n % 16];
+  for (let i = 0; i < m.length; i += 2) piano(ac, bus, m[i + 1], at + m[i] * STEP, 0.13);
+  if (n > 1) for (const k of notes) for (const cents of [0.998, 1.002]) // pad
+    tone(ac, bus, { f: hz(k) * cents, at, peak: 0.012, attack: BAR * 0.45, length: BAR * 1.25, type: 'triangle' });
+  for (const b of [0, BEAT]) // heartbeat, at the moments the heart swells
+    for (const [t, v] of [[0.1, 0.3], [0.37, 0.18]]) tone(ac, bus, { f: 85, to: 42, at: at + b + t, peak: v, attack: 0.012, length: 0.24 });
+}
+if (navigator.audioSession) navigator.audioSession.type = 'playback'; // iOS: play even with the silent switch on
+const music = {
+  on: false, ac: null, start: 0, bar: 0,
+  schedule() { // keep a few seconds queued, so slow timers in the background don't matter
+    while (music.start + music.bar * BAR < music.ac.currentTime + 3) {
+      playBar(music.ac, music.room.bus, music.bar, music.start + music.bar * BAR); music.bar++;
+    }
+  },
+  async toggle() {
+    music.touched = true;
+    if (!music.ac) {
+      music.ac = new (window.AudioContext || window.webkitAudioContext)();
+      music.room = makeRoom(music.ac);
+      music.start = music.ac.currentTime + 0.15;
+      music.schedule(); setInterval(() => music.on && music.schedule(), 500);
+    }
+    music.on = !music.on;
+    snd.textContent = music.on ? '♪ Музыканы өшіру' : '♪ Музыка қосу';
+    await (music.on ? music.ac.resume() : music.ac.suspend());
+  }
+};
+const snd = document.getElementById('snd');
+snd.addEventListener('click', music.toggle);
+document.addEventListener('visibilitychange', () => { // silent while the page is hidden
+  if (music.on) document.hidden ? music.ac.suspend() : music.ac.resume();
+});
+
+function program(vs, fs) {
+  const p = gl.createProgram();
+  for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, '#version 300 es\nprecision highp float;\n' + src); gl.compileShader(s); gl.attachShader(p, s);
+  }
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p));
+  return p;
+}
+
+// All phrases are drawn once, white, into one texture.
+async function makeAtlas() {
+  const F = 88, ROW = 136, SIZE = 2048, PAD = 20;
+  const font = `600 ${F}px Heart, "Noto Serif", Georgia, serif`;
+  await Promise.all(PHRASES.map(p => document.fonts.load(font, p[0]).catch(() => {})));
+  const a = document.createElement('canvas'), g = a.getContext('2d');
+  a.width = a.height = SIZE;
+  g.font = font; g.fillStyle = '#fff'; g.textBaseline = 'middle';
+  let x = 0, y = 0;
+  const rects = PHRASES.map(([text]) => {
+    const w = Math.ceil(g.measureText(text).width) + PAD * 2;
+    if (x + w > SIZE) { x = 0; y += ROW; }
+    g.fillText(text, x + PAD, y + ROW / 2);
+    const r = { u: x / SIZE, v: y / SIZE, w: w / SIZE, h: ROW / SIZE, aspect: w / ROW };
+    x += w;
+    return r;
+  });
+  gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, a);
+  gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  return rects;
+}
+
+// Classic heart curve as the outline, inflated front and back like a pillow.
+function surfacePoint() {
+  const u = Math.random() * 2 - 1, r = Math.sqrt(1 - u * u) * (1 - 0.12 * Math.random() ** 2);
+  let t, speed;
+  do { // keep points in proportion to curve speed, so words don't clump at the tip and cleft
+    t = Math.random() * TAU;
+    speed = Math.hypot(48 * Math.sin(t) ** 2 * Math.cos(t),
+      -13 * Math.sin(t) + 10 * Math.sin(2 * t) + 6 * Math.sin(3 * t) + 4 * Math.sin(4 * t));
+  } while (Math.random() * 30 > speed);
+  const y = 13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t);
+  return [16 * Math.sin(t) ** 3 * r / 15, (y + 2.5) * r / 15, u * 0.5];
+}
+
+async function main() {
+  const rects = await makeAtlas();
+  const words = Array.from({ length: COUNT }, () => {
+    const [x, y, z] = surfacePoint(), a = Math.random() * TAU, d = 2 + Math.random() * 3, c = Math.random();
+    return { x, y, z, sx: Math.cos(a) * d, sy: Math.sin(a) * d, sz: Math.random() * 4 - 2.5,
+      delay: Math.random() * 1.6, kick: 0.5 + Math.random(),
+      size: (0.055 + Math.random() * 0.035) * Math.min(1, 0.45 + (y + 1) * 0.9), // finer words sharpen the tip
+      id: Math.random() < 0.12 ? 0 : Math.random() * PHRASES.length | 0,
+      color: c < 0.5 ? [0.93, 0.09, 0.24] : c < 0.82 ? [1, 0.29, 0.41] : [1, 0.68, 0.7],
+      vx: 0, vy: 0, vz: 0 };
+  });
+  // The words the camera stops at sit just in front of the surface, spread around the middle.
+  const spots = [[-0.3, 0.3], [0.35, 0.1], [-0.15, -0.2], [0.3, 0.4], [-0.45, 0.1], [0.05, 0.05]];
+  const stops = TOUR.map((id, i) => Object.assign(words[i], { id, x: spots[i][0], y: spots[i][1], z: 0.56, size: 0.085 }));
+
+  const bg = program(`out vec2 p; void main(){ p = vec2(gl_VertexID & 1, gl_VertexID >> 1) * 4. - 1.; gl_Position = vec4(p, 0, 1); }`,
+    `in vec2 p; out vec4 o; uniform float aspect, inside, beat, time;
+     float hash(vec2 q){ return fract(sin(dot(q, vec2(127.1, 311.7))) * 43758.5); }
+     void main(){
+       vec2 q = p * vec2(min(aspect, 1.3), 1.) - vec2(0, .1);
+       float d = length(q);
+       vec3 c = mix(vec3(.50,.03,.20), vec3(.075,.01,.045), smoothstep(.1, mix(1.35, 1.9, inside), d));
+       c += vec3(.95,.16,.32) * exp(-d * d * 5.) * mix(.22, .5, inside) * beat;
+       vec2 g = p * vec2(aspect, 1.) * 14. + vec2(0, time * .12), f = fract(g) - .5; // drifting dust
+       float h = hash(floor(g));
+       c += vec3(1.,.5,.6) * step(.8, h) * smoothstep(.06, 0., length(f - (vec2(h * 7., h * 13.) - floor(vec2(h * 7., h * 13.)) - .5) * .7)) * .35;
+       c += (hash(gl_FragCoord.xy) - .5) / 128.;
+       o = vec4(c, 1);
+     }`);
+  const text = program(`layout(location=0) in vec4 box; layout(location=1) in vec4 uv; layout(location=2) in vec4 color; layout(location=3) in float blur;
+     out vec2 t; out vec4 c; flat out float b;
+     void main(){ vec2 k = vec2(gl_VertexID & 1, gl_VertexID >> 1);
+       t = uv.xy + uv.zw * vec2(k.x, 1. - k.y); c = color; b = blur;
+       gl_Position = vec4(box.xy + (k - .5) * box.zw, 0, 1); }`,
+    `in vec2 t; in vec4 c; flat in float b; out vec4 o; uniform sampler2D tex;
+     void main(){ o = vec4(c.rgb, 1) * texture(tex, t, b - .5).a * c.a; }`);
+  const uni = n => gl.getUniformLocation(bg, n);
+  const U = { aspect: uni('aspect'), inside: uni('inside'), beat: uni('beat'), time: uni('time') };
+
+  const STRIDE = 13, data = new Float32Array(COUNT * STRIDE);
+  const empty = gl.createVertexArray(), vao = gl.createVertexArray();
+  gl.bindVertexArray(vao);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, data.byteLength, gl.DYNAMIC_DRAW);
+  [4, 4, 4, 1].forEach((n, i) => {
+    gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, gl.FLOAT, false, STRIDE * 4, i * 16); gl.vertexAttribDivisor(i, 1);
+  });
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+
+  let aspect = 1;
+  const resize = () => {
+    const r = Math.min(devicePixelRatio || 1, 2);
+    canvas.width = innerWidth * r; canvas.height = innerHeight * r; aspect = innerWidth / innerHeight;
+    gl.viewport(0, 0, canvas.width, canvas.height);
+  };
+  addEventListener('resize', resize); resize();
+
+  // clock: seconds since the heart started its show; it pauses while the viewer is in control.
+  let intro = 0, clock = 0, time = 0, last = performance.now(), burst = 99;
+  let free = 0, idle = 0, yaw = 0, pitch = 0, vel = 0, zoom = 1, pinch = 0, moved = 0;
+  const pointers = new Map();
+  const spread = () => { const [a, b] = [...pointers.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+  const grab = () => { free = 1; idle = 0; };
+  const setZoom = z => { grab(); zoom = clamp(z, 0.5, 4); };
+  canvas.addEventListener('pointerdown', e => {
+    canvas.setPointerCapture(e.pointerId); pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 1) moved = 0; else { moved = 99; pinch = spread(); }
+  });
+  canvas.addEventListener('pointermove', e => {
+    const p = pointers.get(e.pointerId); if (!p) return;
+    const dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY;
+    if (pointers.size === 2) { const d = spread(); setZoom(zoom * d / pinch); pinch = d; return; }
+    moved += Math.hypot(dx, dy);
+    if (moved > 6) { grab(); yaw += dx * 0.008; vel = dx * 0.4; pitch = clamp(pitch + dy * 0.008, -1.2, 1.2); }
+  });
+  canvas.addEventListener('pointerup', e => { if (pointers.delete(e.pointerId) && moved <= 6) burst = 0; });
+  canvas.addEventListener('click', () => { if (moved <= 6 && !music.touched) music.toggle(); }); // iOS unlocks sound on click, not pointerup
+  canvas.addEventListener('pointercancel', e => pointers.delete(e.pointerId));
+  canvas.addEventListener('wheel', e => { e.preventDefault(); setZoom(zoom * Math.exp(-e.deltaY * 0.001)); }, { passive: false });
+
+  let shown = -1, capTimer;
+  function caption(id) {
+    if (id === shown) return;
+    const first = shown < 0; shown = id; cap.style.opacity = 0; clearTimeout(capTimer);
+    capTimer = setTimeout(() => {
+      cap.children[0].textContent = PHRASES[id][0]; cap.children[1].textContent = PHRASES[id][1]; cap.style.opacity = 1;
+    }, first ? 0 : 300);
+  }
+
+  let away = 0; // 0 = scripted camera, 1 = viewer's camera
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now; time += dt; intro += dt; burst += dt;
+    if (free) {
+      if (!pointers.size) { idle += dt; yaw += vel * dt; vel *= Math.exp(-3 * dt); }
+      if (idle > 4) { free = 0; clock = 0; vel = 0; yaw -= Math.round(yaw / TAU) * TAU; }
+    } else {
+      if (intro > ASSEMBLE - 1 && !calm) clock += dt;
+      const k = Math.exp(-2 * dt); yaw *= k; pitch *= k; zoom = 1 + (zoom - 1) * k;
+    }
+    away += (free - away) * (1 - Math.exp(-5 * dt));
+
+    // Script: one full turn, then fly in and visit the stops, then fly back out.
+    const at = clock % CYCLE, tour = at - SPIN;
+    const inside = ease(tour / 2) * (1 - ease((tour - TOUR_TIME) / 2)) * (1 - away);
+    const turn = TAU * ease(at / SPIN) * (1 - away);
+    const n = clamp(Math.floor(tour / STOP), 0, stops.length - 1);
+    const hop = n ? ease((tour - n * STOP) / 1.1) : 1, A = stops[Math.max(0, n - 1)], B = stops[n];
+    caption(tour > 0 && !free ? B.id : Math.floor(time / 2.4) % 7);
+
+    const phase = (music.on ? Math.max(0, music.ac.currentTime - music.start) : time) % BEAT, pulse = (c, w) => Math.exp(-(((phase - c) / w) ** 2));
+    const beat = calm ? 0 : pulse(0.15, 0.07) + 0.6 * pulse(0.42, 0.09), swell = 1 + 0.035 * beat * (1 - inside);
+    const near = s => Math.max(0.7, FOCAL * s.size * rects[s.id].aspect / Math.min(1.15 * aspect, 0.95)); // word fills ~half the width
+    const home = Math.max(FOCAL * 1.3 / aspect, FOCAL * 1.55) / zoom + 0.35;
+    const cx = mix(0, mix(A.x, B.x, hop), inside), cyy = mix(-0.12 * home / FOCAL, mix(A.y, B.y, hop), inside);
+    const gap = mix(near(A), near(B), hop) * (1 + 0.35 * Math.sin(Math.PI * hop) * (n ? 1 : 0));
+    const cz = Math.exp(mix(Math.log(home), Math.log(gap), inside)) + 0.56 * inside; // log zoom feels even
+    const ang = yaw + turn, c1 = Math.cos(ang), s1 = Math.sin(ang), c2 = Math.cos(pitch), s2 = Math.sin(pitch);
+    const q = burst / 0.35, blast = q < 14 ? 1.5 * q * Math.exp(1 - q) : 0;
+
+    for (const w of words) {
+      const e = calm ? 1 : 1 - (1 - clamp((intro - w.delay) / 2.4)) ** 4, k = swell * (1 + blast * w.kick);
+      const wide = stops.includes(w) ? k : k * (1 + 1.1 * inside); // the heart opens up around the camera
+      const x = mix(w.sx, w.x * wide, e), y = mix(w.sy, w.y * wide, e), z = mix(w.sz, w.z * k, e);
+      const z1 = z * c1 - x * s1;
+      w.vx = x * c1 + z * s1 - cx; w.vy = y * c2 - z1 * s2 - cyy; w.vz = cz - (z1 * c2 + y * s2);
+    }
+    words.sort((a, b) => b.vz - a.vz);
+
+    let i = 0;
+    for (const w of words) {
+      const d = w.vz; if (d < 0.08) continue;
+      const k = FOCAL / d, r = rects[w.id], h = w.size * k * 1.5, wd = h * r.aspect / aspect, px = w.vx * k / aspect, py = w.vy * k;
+      if (Math.abs(px) > 1 + wd / 2 || Math.abs(py) > 1 + h / 2) continue;
+      const star = inside * (w === B ? hop : w === A ? 1 - hop : 0);
+      const out = clamp(0.62 + (cz - d) * 0.75, 0.16, 1);                      // far side is dimmer
+      const clear = clamp((d - gap * 0.55) / (gap * 0.4)) * mix(0.35, 0.75, clamp(Math.hypot(px, py * 2.2) * 1.4))
+        * clamp(1.15 - (d - gap) * 0.75, 0.3, 1)                               // keep the focused word readable,
+        * mix(0.12, 1, clamp(Math.hypot(px * Math.min(aspect, 1), (py + 0.77) * 2) * 1.8 - 0.1)); // and the caption
+      const alpha = mix(mix(out, clear, inside), 1, star), hot = w.color, o = i++ * STRIDE;
+      data[o] = px; data[o + 1] = py; data[o + 2] = wd; data[o + 3] = h;
+      data[o + 4] = r.u; data[o + 5] = r.v; data[o + 6] = r.w; data[o + 7] = r.h;
+      for (let j = 0; j < 3; j++) data[o + 8 + j] = mix(mix(hot[j], hot[j] * 0.6 + [1, 0.62, 0.68][j] * 0.4, inside), [1, 0.97, 0.94][j], star);
+      data[o + 11] = alpha;
+      data[o + 12] = inside * (1 - star) * clamp(Math.abs(d - gap) * 2.4, 0.4, 2.6); // depth of field via mip level
+    }
+
+    gl.useProgram(bg); gl.bindVertexArray(empty);
+    gl.uniform1f(U.aspect, aspect); gl.uniform1f(U.inside, inside); gl.uniform1f(U.beat, 1 + 0.5 * beat); gl.uniform1f(U.time, time);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    gl.useProgram(text); gl.bindVertexArray(vao);
+    gl.bufferSubData(gl.ARRAY_BUFFER, 0, data, 0, i * STRIDE);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, i);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+if (gl) main();
+else cap.innerHTML = '<b>Мен сені сүйемін ❤</b><span>Бұл браузер WebGL 2 қолдамайды</span>';
+</script>
+</body>
+</html>
